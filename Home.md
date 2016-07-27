@@ -1,6 +1,6 @@
 # Welcome to the ilddirac wiki!
 
-# ilddirac is a tool for ILD MC production based on DIRAC and iLCDirac.
+ilddirac is a tool for ILD MC production based on DIRAC and iLCDirac.
 
 # A command to start ILD MC production chain is
 $ python ILDProductionChain.py dry_or_nodry_switch config_file
@@ -10,6 +10,7 @@ config_file : defines run parameter. A sample file for mokka job is ILDDBD-mokka
 
 # Git tips
 After standard ilcdirac installation, move to the nstalled directory, then do
+
      $ mv ILCDIRAC ILCDIRAC-orig
      $ git clone https://gitlab.cern.ch/sailer/ILCDIRAC.git
      $ git checkout ildProdAdaption
