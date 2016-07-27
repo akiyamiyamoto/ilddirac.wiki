@@ -18,7 +18,8 @@ After standard ilcdirac installation, move to the nstalled directory, then do
      $ git fetch gh   # This command will take a long time.
      $ git checkout -b newRec gh/master  # checkout master branch in github as a local newRec branch.
  
- 
+     $ cd <any_where>
+     $ git clone https://github.com/akiyamiyamoto/ildprod.git 
 
     
 
